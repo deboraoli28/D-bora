@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu primeiro site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Cabeçalho da pagina -->
+    <header>
+        <!-- Area do menu de navegação-->
+        <nav class="menu">
+            <ul>
+                <!--Menu com links para outras paginas-->
+                <li><a href="index.html">Inicício </a></li>
+                <li><a href="igreja.html">Igreja </a></li>
+                <li><a href="">Crescendo com Débora </a></li>
+                <li><a href="amizades.html"> Amigas </a></li>
+                <li><a href="">Contato </a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <!-- Seção Banner / HERO-->
+        <section class="hero">
+            <!-- Imagem Banner-->
+            <img src="img/Foto familia sem fundo.png"imagem familia">
+        </section>
+        <!--Seção Sobre Nós -->
+        <section id="sobre" class="sobre">
+            <!-- Container principal ue organiza a imagem e o texto 
+                 lado a lado-->
+            <div class="container-sobre">
+                <!-- Coluna da Imagem-->
+                <div class="Sobre-imagem">
+                    <!-- Imagem Representando a equipe ou empresa-->
+                    <img src="" alt="">
+                </div>
+                <div class="sobre-texto">
+                    <h2> + Débora </h2>  
+                       <!-- Container para os cards de valores-->
+                    <div class="valores">
+                        <div class="valor-card">
+                            <img src="img/foto bb.png" alt="foto bebe">
+                            <h4>Quando nasci.</h4>
+                            <p> Nasci em 28/05/2009, e atualmente tenho 16 anos.
+                            </p>
+                        </div>
+                        <div class="valor-card">
+                            <img src="img/foto violao.png" alt="foto violao">
+                            <h4>O que gosto de fazer.</h4>
+                            <p> No meu aniversario de 8 anos, ganhei um violão,
+                                e a partir desse dia sempre gostei de tocar e cantar
+                                e isso se tornou meu passa tempo favorito.
+                            </p>
+                        </div>
+                        <div class="valor-card">
+                            <img src="img/foto familiaaa.png" alt="foto familia">
+                            <h4>Familia.</h4>
+                            <p> Meus pais tiveram 6 filhos, mas 2 veio a falecer,
+                                hoje em dia somos em 4 filhos, e eu sou a segunda
+                                filha mais velha. 
+
+                            </p>
+                        </div>
+                        <div class="valor-card">
+                            <img src="img/foto sobre mim (1).png" alt="eu">
+                            <h4>Sobre mim.</h4>
+                            <p> Desde pequena sempre gostei de conhecer coisas novas,
+                                e sempre fui muito agitada, mas tambem sou muito sentimental
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="contato-form" id="contato">
+           <!-- Titulo e descrição-->
+            <h2> Entre em contato </h2>
+            <p> Preencha o formulario abaixo e entraremos em contato</p>
+            <form action="" method="post">
+                <!-- Campo nome-->
+                 <div>
+                    <label for="nome">Nome:</label>
+                    <input type="text" name="nome" id="nome" placeholder="Seu nome" required>
+                 </div>
+                      <!-- Campo Email-->
+                    <div>
+                    <label for="email"> E-mail:</label>
+                    <input type="=email" name="email"
+                    id="email" placeholder="Seu E-mail" required>
+                    </div>
+                    <!-- Campo assunto-->
+                     <div>
+                       <label for="assunto"> Assunto: </label>
+                       <input type="text" id="assunto" name="assunto"
+                       placeholder="assunto da menssagem" required>
+                    </div>
+                    <!-- Area de texto para mensagem -->
+                     <div>
+                        <p> Escreva sua mensagem</p>
+                       <textarea name="Mensagem" id="Mensagem"
+                       rows="5" placeholder="Escreva sua mensagem"
+                          required></textarea>
+                    </div>
+                    <button type="submit"> Enviar</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 - Exemplo de site </p>
+    </footer>
+</body>
+
+</html>
