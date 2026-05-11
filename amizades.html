@@ -15,22 +15,198 @@
         <nav class="menu">
             <ul>
                 <!--Menu com links para outras paginas-->
-                <li><a href="index.html">Inicício </a></li>
+                <li><a href="index.html">Inicío </a></li>
                 <li><a href="igreja.html">Igreja </a></li>
-                <li><a href="">Crescendo com Débora </a></li>
-                <li><a href="amizades.html"> Amigas </a></li>
-                <li><a href="">Contato </a></li>
+                <li><a href="crescendo.html">Crescendo com Débora </a></li>
+                <li><a href="amizades.html"> Débora e cia </a></li>
             </ul>
         </nav>
     </header>
-    <main>
-      <img src="img/amizades certo.png" class="amizades">
-      
-       
-    </main>
-    <footer>
-        <p>&copy; 2026 - Exemplo de site </p>
+    <!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Minhas amigas</title>
+    <style>
+        
+
+        /* o que faz os card ficar um do lado do outro */
+        .grade {
+            display: flex; /* deixa os cards flexsiveis  e deixa os cards lado a lado*/ 
+            flex-wrap: wrap; /* quebra a linha em telas menores */ 
+            justify-content: center; /*centraliza os cards no centro horizontalmente */
+            gap: 30px; /*espaçamento de 30px entre os cards */ 
+        }
+
+        /* borda circular branca em volta do card */
+        .card {
+            background: white; /* fundo do card */ 
+            border-radius: 50%; /* borda arredondada dos cards */ 
+            padding: 15px; /*espaçamento interno de 15px em todos os lados */ 
+            width: 250px; /* largura */ 
+            height: 250px; /* altura */ 
+            display: flex; /* deixa os cards flexiveis */ 
+            align-items: center; /* centraliza os itens verticslmente */ 
+            justify-content: center; /* centraliza os itens horizontalmente */ 
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* sombra */
+            transition: transform 0.3s ease, box-shadow 0.3s ease ; /* animação de o.3 segundos */ 
+        }
+
+        /* Efeito ao passar o mouse (e o circulo ficar maior )*/
+        .card:hover {
+            transform: translateY(-10px) scale(1.02); /* move 10 px para a esquerda e aumenta o tamanho em 2% */ 
+            box-shadow: 0 20px 30px rgba(0,0,0,0.2); /* sombra mais escura */ 
+        }
+
+        /* para a foto ficar em seu lugar quando o mouse passar por cima */
+        .foto {
+            width: 220px; /* largura*/ 
+            height: 220px; /* altura */ 
+            object-fit: cover; /* preenche todo o espaço cortando as formas sem deformar */
+            border-radius: 50%; /*tranforma a foto quadrada em redonda  */ 
+            border: 4px solid #ed72f8; /* borda rosa de 4px ao redor da foto */
+            transition: all 0.3s ease; /* animamção */ 
+        }
+
+        /* Efeito ao passar o mouse na foto */
+        .card:hover .foto {
+            transform: scale(1.05); /* quando o mouse passa sobre o card a foto de dentro aumenta em 5% */  
+            border-color: #e21ee9; /* a borda rosa muda para roxo */ 
+            box-shadow: 0 0 20px rgba(87, 221, 255, 0.918); /* brilho ao redor da foto */
+        }
+    </style>
+</head>
+<body>
+    <p>
+
+    </p>
+
+    <div class="titulo">
+         Amigos e Familia
+    </div>
+    <div class="subtitulo">“A amizade é um dos elementos mais importantes
+          para descobrir a presença de Deus, entre nós.” - 
+            Santo Agostinho </div>
+
+    <div class="grade">
+
+        <!-- Amiga 1 -->
+        <div class="card">
+            <img class="foto" src="img/duda.jpeg" alt="Amiga">
+        </div>
+
+        <!-- Amiga 2 -->
+        <div class="card">
+            <img class="foto" src="img/be e ana.jpeg" alt="Amiga">
+        </div>
+
+        <!-- Amiga 3 -->
+        <div class="card">
+            <img class="foto" src="img/leo.jpeg" alt="Amiga">
+        </div>
+
+        <!-- Amiga 4 -->
+        <div class="card">
+            <img class="foto" src="img/be.jpeg" alt="Amiga">
+        </div>
+
+        <!-- Amiga 5 -->
+        <div class="card">
+            <img class="foto" src="img/maria.jpeg" alt="Amiga">
+        </div>
+
+        <!-- Amiga 6 -->
+        <div class="card">
+            <img class="foto" src="img/ana bb.jpeg" alt="Amiga">
+        </div>
+        
+        <!-- Amiga 7-->
+        <div class="card">
+            <img class="foto" src="img/escola.jpeg" alt="Amiga">
+        </div>
+
+        <!-- Amiga 8 -->
+        <div class="card">
+            <img class="foto" src="img/cecilia.jpeg" alt="Amiga">
+        </div>
+
+        <!-- Amiga 9 -->
+        <div class="card">
+            <img class="foto" src="img/gi.jpeg" alt="Amiga">
+        </div>
+
+        <!-- Amiga 10 -->
+        <div class="card">
+            <img class="foto" src="img/lara.jpeg" alt="Amiga">
+        </div>
+
+        <!-- Amiga 11 -->
+        <div class="card">
+            <img class="foto" src="img/crianças.jpeg" alt="Amiga">
+        </div>
+
+        <!-- Amiga 12-->
+        <div class="card">
+            <img class="foto" src="img/isa.jpeg" alt="Amiga">
+        </div>
+
+         <!-- Amiga 13 -->
+        <div class="card">
+            <img class="foto" src="img/leo e helena.jpeg" alt="Amiga">
+        </div>
+
+        <!-- Amiga 14-->
+        <div class="card">
+            <img class="foto" src="img/miguel.jpeg" alt="Amiga">
+        </div>
+
+        <!-- Amiga 15 -->
+        <div class="card">
+            <img class="foto" src="img/maju.jpeg" alt="Amiga">
+        </div>
+
+        <!-- Amiga 16 -->
+        <div class="card">
+            <img class="foto" src="img/pais.jpeg" alt="Amiga">
+        </div>
+
+        <!-- Amiga 17 -->
+        <div class="card">
+            <img class="foto" src="img/gabi.jpeg" alt="Amiga">
+        </div>
+
+        <!-- Amiga 18 -->
+        <div class="card">
+            <img class="foto" src="img/leo vigilia.jpeg" alt="Amiga">
+        </div>
+        
+        <!-- Amiga 19-->
+        <div class="card">
+            <img class="foto" src="img/scolares.jpeg" alt="Amiga">
+        </div>
+
+        <!-- Amiga 20 -->
+        <div class="card">
+            <img class="foto" src="img/meninas.jpeg" alt="Amiga">
+        </div>
+
+        <!-- Amiga 21 -->
+        <div class="card">
+            <img class="foto" src="img/meias.jpeg" alt="Amiga">
+        </div>
+
+        <!-- Amiga 22 -->
+        <div class="card">
+            <img class="foto" src="img/irmas.jpeg" alt="Amiga">
+        </div>
+
+        <!-- Amiga 23 -->
+        <div class="card">
+            <img class="foto" src="img/gi e be.jpeg" alt="Amiga">
+        </div>
+    </div>
+<footer>
+        <p> &copy; 2026 - Débora </p>
     </footer>
 </body>
-
 </html>

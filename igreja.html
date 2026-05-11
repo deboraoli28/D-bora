@@ -15,22 +15,165 @@
         <nav class="menu">
             <ul>
                 <!--Menu com links para outras paginas-->
-                <li><a href="index.html">Inicício </a></li>
+                <li><a href="index.html">Inicío </a></li>
                 <li><a href="igreja.html">Igreja </a></li>
-                <li><a href="">Crescendo com Débora </a></li>
-                <li><a href="amizades.html"> Amigas </a></li>
-                <li><a href="">Contato </a></li>
+                <li><a href="crescendo.html">Crescendo com Débora </a></li>
+                <li><a href="amizades.html"> Débora e cia </a></li>
             </ul>
         </nav>
     </header>
-    <main>
-      <img src="img/Caminho Neocatecumenal.png" class="igreja">
-      
-       
-    </main>
-    <footer>
-        <p>&copy; 2026 - Exemplo de site </p>
-    </footer>
-</body>
+   <!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Igreja</title>
 
+    <style>
+       
+        .header h1 {
+            font-size: 28px; /* tamanho da fonte */
+            margin-bottom: 15px; /* afasta o titulo do prox elemento */ 
+        }
+
+
+        /* Galeria de imagens */
+        .galeria {
+            max-width: 1300px; /* largura maxima */ 
+            margin: 0 auto; /* margem para centralizar */
+            padding: 50px 20px; /* preenchimneto de espaçamento */
+            display: grid; /* organiza as imagens em linhas e colunas */ 
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* cria quantas colunas cuberem  (cada coluna tem no minimo 300px )*/
+            gap: 30px; /*espaçamento de 30px entre cada card */
+        }
+
+        /* Cada card de imagem */
+        .card-imagem {
+            background: white; /* fundo do card */
+            border-radius: 25px; /* cantos arredondados */ 
+            overflow: hidden; /* esconde o conteudo que ultrapassa os limites do card */ 
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1); /*sombra */ 
+            transition: transform 0.3s ease, box-shadow 0.3s ease; /*cria animações */
+            cursor: pointer; /*muda o cursor do mouse para mãozinha */
+        }
+        
+        /* o card levanta e a sombra aumenta, oq da um efeito de flutuação */
+        .card-imagem:hover {
+            transform: translateY(-8px); /* move 8px p cima quando o mouse passar por cima*/ 
+            box-shadow: 0 20px 30px rgba(0,0,0,0.2); /*sombra mais forte e para baixo */
+        }
+
+        /*imagem do card com a animação */ 
+        .card-imagem img {
+            width: 100%; /* ocupa toda a largura disponivel do card */
+            height: 280px; /*altura fixa */
+            object-fit: cover; /* redimensiona a imagem para prencher o espaço sem deformar (da o zoom para a transição) */ 
+            transition: transform 0.3s ease; /* transição */ 
+        }
+
+        .card-imagem:hover img {
+            transform: scale(1.03); /* quando o mouse passa sobre o card, a imagem dentro dele aumenta em 3%, o que da o efeito de zoom na img */
+        }
+
+
+
+        /* Faz o site se adptar a varios dispositivos diferente */
+        @media (max-width: 768px) {
+           
+            .galeria {
+                gap: 20px;
+                padding: 30px 15px;
+            }
+            .card-imagem img {
+                height: 220px;
+            }
+        }
+    </style>
+</head>
+<body>
+    
+    <h2>
+        ㅤㅤ
+    </h2>
+    
+    <!-- titulo do site-->
+    <div class="titulo">
+         Caminho Neocatecumenal
+    </div>
+    <!-- subtitulo -->
+    <div class="subtitulo">"Há que fazer comunidades cristãs como a Sagrada Família de Nazaré,
+         que vivam na humildade, simplicidade e louvor: o outro é Cristo" - Kiko Arguello </div>
+
+    <!-- Galeria de imagens -->
+    <div class="galeria">
+
+        <!-- Imagem 1 -->
+        <div class="card-imagem">
+            <img src="img/eu e leo.jpeg" alt=" Igreja">
+        </div>
+
+        <!-- Imagem 2 -->
+        <div class="card-imagem">
+            <img src="img/vo e vó.jpeg" alt="Missa Dominical">
+        </div>
+
+        <!-- Imagem 3 -->
+        <div class="card-imagem">
+            <img src="img/tio pedro e tio fabiano.jpeg" alt="Imagem de Nossa Senhora">
+        </div>
+
+        <!-- Imagem 4 -->
+        <div class="card-imagem">
+            <img src="img/tio fabiano.jpeg" alt="Grupo de Jovens">
+        </div>
+
+        <!-- Imagem 5 -->
+        <div class="card-imagem">
+            <img src="img/gi e be.jpeg" alt="Momento de Oração">
+        </div>
+
+        <!-- Imagem 6 -->
+        <div class="card-imagem">
+            <img src="img/pascoa 2025.jpeg" alt="Vitrais da Igreja">
+        </div>
+
+        <!-- Imagem 7 -->
+        <div class="card-imagem">
+            <img src="img/pascoa 2026.jpeg" alt="Via Sacra">
+        </div>
+
+        <!-- Imagem 8 -->
+        <div class="card-imagem">
+            <img src="img/comunidade.jpeg" alt="Comunidade">
+        </div>
+
+        <!-- Imagem 9 -->
+        <div class="card-imagem">
+            <img src="img/maju.jpeg" alt="Adoração">
+        </div>
+
+        <!-- Imagem 10 -->
+        <div class="card-imagem">
+            <img src="img/padre rafael.jpeg" alt="Comunidade">
+        </div>
+
+        <!-- Imagem 11 -->
+        <div class="card-imagem">
+            <img src="img/maria.jpeg"Adoração">
+        </div>
+
+         <!-- Imagem 12 -->
+        <div class="card-imagem">
+            <img src="img/eu e padre rafael.jpeg"Adoração">
+        </div>
+
+    </div>
+
+    <!-- rodapé-->
+<footer>
+        <p> &copy; 2026 - Débora</p>
+    </footer>
+
+</body>
+</html>
 </html>

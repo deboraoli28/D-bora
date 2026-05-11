@@ -1,161 +1,211 @@
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background: radial-gradient(circle, rgba(215, 61, 242, 1) 0%, rgba(148, 187, 233, 1) 100%); /*color de fundo*/
-    margin: 0;   
+    background: #f7ebf0;
+    background: radial-gradient(circle, rgba(247, 235, 240, 1) 0%, rgba(252, 177, 247, 0.99) 100%);
+    ;
+    /*color de fundo*/
+    margin: 0;
 }
+
 /* menu de navegação */
 .menu {
-    background-color: #fffdff;/* cor de fundo do menu */
-    text-align: right; /* centraliza itens a direita */
-    padding: 15px 0; /* espaço interno */
-    position: fixed; /* Menu fica fixo no topo ao rolar a pagina */
-    width: 100%; /* ocupa toda a largura */
-    top: 0; /* fixa no topo*/
+    background-color: #fffdff;
+    /* cor de fundo do menu */
+    text-align: right;
+    /* centraliza itens a direita */
+    padding: 15px 0;
+    /* espaço interno */
+    position: fixed;
+    /* Menu fica fixo no topo ao rolar a pagina */
+    width: 100%;
+    /* ocupa toda a largura */
+    top: 0;
+    /* fixa no topo*/
     left: 0;
-    z-index: 10;    
+    z-index: 10;
 }
+
 .menu ul {
-list-style: none; /* remove marcadores da lista*/
-margin: 0;
-padding: 0;
+    list-style: none;
+    /* remove marcadores da lista*/
+    margin: 0;
+    padding: 0;
 }
-.menu li{
-    display: inline; /* itens lado a lado*/  
-    margin: 0 15px; /* espaço entre os intens*/     
+
+.menu li {
+    display: inline;
+    /* itens lado a lado*/
+    margin: 0 15px;
+    /* espaço entre os intens*/
 }
+
 .menu a {
-    color: rgb(1, 1, 1); /* cor do texto */
-    text-decoration: none; /*remove sublinhado */
-    font-weight:bold ;
+    color: rgb(1, 1, 1);
+    /* cor do texto */
+    text-decoration: none;
+    /*remove sublinhado */
+    font-weight: bold;
 }
-.menu a:hover{
-    text-decoration: underline;
-    color: #af00bf;
+ /* animação de passar o mouse */
+.menu a:hover {
+    text-decoration: underline; /*deixa o texto subinhado */
+    color: #e97bf3; /* cor para deixar o link pintado */
 }
+
 .sobre {
-    background: #d73df2;
-background: radial-gradient(circle, rgba(215, 61, 242, 1) 0%, rgba(148, 187, 233, 1) 100%);
-    padding: 80px 20px;
+    background: radial-gradient(circle, rgba(247, 235, 240, 1) 0%, rgba(252, 177, 247, 0.99) 100%); /* fundo da tela inicial */
+    padding: 80px 20px; /* preenchimento */
 }
+
 .container-sobre {
-    display: flex; /* Ativa o FlexBox para alinhar colunas lado a lado */
-    align-items: center; /* alinha verticalmente no centro*/
-    justify-content: center; /*centraliza horizontalmente */ 
-    gap: 40px; /*espaço entre imagem e texto */
-    flex-wrap: wrap; /* faz os elementos quebrarem a linha em telas
+    display: flex;
+    /* Ativa o FlexBox para alinhar colunas lado a lado */
+    align-items: center;
+    /* alinha verticalmente no centro*/
+    justify-content: center;
+    /*centraliza horizontalmente */
+    gap: 40px;
+    /*espaço entre imagem e texto */
+    flex-wrap: wrap;
+    /* faz os elementos quebrarem a linha em telas
     menores (responsivo) */
 }
+
 /* coluna do texto */
 .sobre-texto {
-    max-width: 600px; /*limita largura do texto
+    max-width: 600px;
+    /*limita largura do texto
     psra melhorar a leitura*/
 }
+
 /* Estilo do titulo principal da seção*/
 .sobre-texto h2 {
-    color: #ffffff; /* cor roxa do titulo */
-    margin-bottom: 20px; /*Espaço abaixo do titulo */
-    font-size: 2em; /* Tamanho maior do texto*/
+    color: #080808;
+    /* cor roxa do titulo */
+    margin-bottom: 20px;
+    /*Espaço abaixo do titulo */
+    font-size: 2em;
+    /* Tamanho maior do texto*/
 }
+
 /* Subtitulo "Nossos Valores" */
 .sobre-texto h3 {
     color: #fefefe;
-    margin-top: 30px; /* espaço acima do subtitulo*/
-    margin-bottom: 20px; /* espaço abaixo do subtitulo */
-}
-/*container dos cards e valores  */ 
-.valores {
-    display: flex; /* Flexbox para alinhar os cards */
-    flex-wrap: wrap; /* Quebra de linha em telas menores*/ 
-    gap: 20px; /* Espaço entre os cards / */ 
-}
-/*cada card de valor */ 
-.valor-card {
-    background-color: white; /* fundo branco par destaque */ 
-    padding: 20px; /* espaço interno do card */ 
-    border-radius: 10px; /* bordas arredondadas */
-    flex: 1 1 200px; /*responsivo: ocupa espaço e se ajusta  */
-    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1); /*sombra leve*/
-}
-.valor-card img {
-    width: 250px
-}
- .contato-form {
-    max-width: 600px; /*Largura maxima do formulario*/
-    margin: 80px auto; /*centraliza horizontalmente e da espaço vertical*/ 
-    background-color: rgb(255, 255, 255);
-    padding: 30px; /*espaçamento interno*/ 
-    border-radius: 10px; /*espaçamento interno */ 
-    box-shadow: 0 0 10px rgb(0, 0, 0, 0.1); /* Sombra suave*/
-    text-align: left; /* alinhar textos a esquerda */ 
-
- }
- .contato-form h2 {
-    text-align:center ; /* titulo  centralizado */ 
+    margin-top: 30px;
+    /* espaço acima do subtitulo*/
     margin-bottom: 20px;
-    color: #d73df2;
- }
- .contato-form p {
-    text-align: center;
-    margin-bottom: 5px;
-
- }
- .contato-form label {
-    display: block; /* cada label em linha seprada */ 
-    margin-bottom: 5px;
-    font-weight: bold;
- }
- .contato-form input,
- .contato-form textarea{
-  width: 100%; /*ocupa toda a largura do formulario */ 
-  padding: 10px, 5px; /* espaço interno */ 
-  margin-bottom: 20px; /*espaço entre campos */ 
-  border: 1px solid #ccc; /* borda cinza*/ 
-  border-radius: 5px; /*bordas arredondadas */ 
-  font-size: 1em; /* tamanho da fonte */ 
-   
- }
- .contato-form button { 
-    background-color: #d73df2;
-    color: white;
-    padding: 12px 20px;
-    border: none;
-    border-radius: 5px;
-    font-weight: bold;
-    cursor: pointer;
- }
-footer{
-    background-color: #d73df2;
-    color: rgb(255, 255, 255);
-    text-align: center ;
-    padding: 15px 0;
-    margin-top: 40px;
-    font-size: 14px;
+    /* espaço abaixo do subtitulo */
 }
+
+/*container dos cards e valores  */
+.valores {
+    display: flex;
+    /* Flexbox para alinhar os cards */
+    flex-wrap: wrap;
+    /* Quebra de linha em telas menores*/
+    gap: 20px;
+    /* Espaço entre os cards  */
+    transform: scale(1.05); /* aumenta o elemento 5% */ 
+    box-shadow: 0 0 20px rgba(233, 30, 99, 0.4) /* sobmbra do card */
+}
+
+/*cada card de valor */
+.valor-card {
+    background: white;
+    /* fundo branco par destaque */
+    padding: 20px;
+    /* espaço interno do card */
+    border-radius: 10px;
+    /* bordas arredondadas */
+    flex: 1 1 200px;
+    /*responsivo: ocupa espaço e se ajusta  */
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+    /*sombra leve*/
+
+}
+
+.valor-card img {
+    width: 250px /* tamanho da img do card */
+}
+
+/*rodapé*/
+footer {
+    background-color: #d73df2; /*fundo do roda0pé*/
+    color: rgb(255, 255, 255); /* cor do texto */
+    text-align: center; /* centraliza o texto */
+    padding: 15px 0; /*preenchimento */
+    margin-top: 40px; /*margem do rodapé 40px acima */
+    font-size: 14px; /* define o tamnho da fonte */
+}
+
 .hero {
-    position: relative; /*necessario para posicionar o conteudo sobre a imagem */ 
-    width: 100%; 
-    height: 50vh; /* ocupa toda ou parcial a altura da tela */ 
-    overflow: hidden; /*evita que a imagem ultrapasse a sesção */ 
-}
-.hero img { 
-     width: 100%; /* ocupa toda a largura */ 
-     height: 100%; /*ocupa toda a altura  da seção*/ 
-     object-fit: cover; /*corta e ajusta a imagem proporciomalmente */
-}
-.sobre-imagem img{
-     width: 100%;
-     max-width: 400px;
-     border-radius: 10px;
-     box-shadow: 0 5px 15px rgba( 0, 0, 0, 0.1);
-    
-
-} 
-.igreja {
+    position: relative;
+    /*necessario para posicionar o conteudo sobre a imagem */
     width: 100%;
+    height: 50vh;
+    /* ocupa toda ou parcial a altura da tela */
+    overflow: hidden;
+    /*evita que a imagem ultrapasse a sesção */
+}
+
+.hero img {
+    width: 100%;
+    /* ocupa toda a largura */
+    height: 100%;
+    /*ocupa toda a altura  da seção*/
+    object-fit: cover;
+    /*corta e ajusta a imagem proporciomalmente */
+}
+
+.sobre-imagem img {
+    width: 100%; /* tamanho da img*/ 
+    max-width: 400px; 
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); /* sombra */
+
+
+}
+
+.igreja {
+    width: 100%; 
     height: 110vh;
 }
+
 .amizades {
-    position: relative;
+    position: relative; 
     width: 100%;
     height: 100vh;
+}
+
+.sobre-imagem {
+    width: 20px; /* largura da imagem */
+}
+
+/* titulo do site */
+.titulo {
+    font-size: 35px; /*tamnho da fonte */
+    font-weight: bold; /* deixa  o titulo em negrito */ 
+    background: linear-gradient(135deg, #f406fc, #87ccf6); /* cria um gradiant diagnonal (cor do titulo ) */
+    background-clip: text; /* recorta o fundo para seguir o formato do texto */ 
+    color: transparent; /* torna a cor do texto tranparente */ 
+    margin-bottom: 10px; /* add um espaço externo de 10 px abaixo do titulo */ 
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    /* Fonte do texto */
+    background: #f7ebf0;
+    background: radial-gradient(circle, rgba(247, 235, 240, 1) 0%, rgba(252, 177, 247, 0.99) 100%);
+    /* Cor de fundo */
+    padding: 40px 20px;
+    /* Espaço nas bordas */
+    text-align: center;
+    /* Centraliza tudo */
+}
+
+.subtitulo {
+    font-size: 18px; /* tamanho da fonte */
+    color: #ad14a5; /* cor do subtitulo */
+    margin-bottom: 40px; /*margem do subtitulo */
+    font-style: italic; /*deixa o texto inclinado */
 }

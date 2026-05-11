@@ -1,0 +1,252 @@
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu primeiro site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Cabeçalho da pagina -->
+    <header>
+        <!-- Area do menu de navegação-->
+        <nav class="menu">
+            <ul>
+                <!--Menu com links para outras paginas-->
+                <li><a href="index.html">Inicío </a></li>
+                <li><a href="igreja.html">Igreja </a></li>
+                <li><a href="crescendo.html">Crescendo com Débora </a></li>
+                <li><a href="amizades.html"> Débora e cia </a></li>
+            </ul>
+        </nav>
+    </header>
+    <!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <h2>
+        ㅤㅤ
+    </h2>
+    <!-- titulo-->
+    <title>Crescendo com Débora</title>
+    <style>
+        
+        /* Grade horizontal (um do lado do outro) */
+        .album {
+            display: flex; /* organiza os cards lado a ladp */ 
+            flex-wrap: wrap; /* quebra a linha */ 
+            justify-content: center; /* centraliza horizontalmente os cards */
+            align-items: stretch; /* faz os cards ter a mesma altura */
+            gap: 30px; /*espaço de 30px entre cada card */
+            max-width: 1400px; /* largura maxima de cada card */ 
+            margin: 0 auto; /*centraliza horizontalmene as margens laterais */
+        }
+
+        /* Cada card */
+        .card {
+            background: white; /*fundo do card */
+            border-radius: 25px; /*cantos arredondados */
+            padding: 20px; /* preenchimento */ 
+            width: 250px; /* largura fix */
+            text-align: center; /* centraliza o texto dentro do card  */
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1); /*  sombra do card*/
+            transition: transform 0.3s ease, box-shadow 0.3s ease; /* Animação de 0.3 segundos para movimento e sombra */
+            display: flex; /*organiza os intens */ 
+            flex-direction: column; /* direciona os itens empilhados verticalmente */
+            align-items: center; /* centraliza os itens horizontalmente dentro do card */ 
+        }
+
+        .card:hover {
+            transform: translateY(-8px); /* move o card 8px p cima quando o mouse passa */ 
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15); /*deixa a sombra mais forte */ 
+        }
+
+        /* Idade em destaque */
+        .idade {
+            background: linear-gradient(135deg, #8ff4f1, #f062e9); /* cor do titulo da idade */
+            display: inline-block; /* ocupa apenas o espaço do conteudo e não a linha toda */ 
+            padding: 6px 15px; /*preenchimento 6px p cima e 15px p baixo */
+            border-radius: 50px;  /* cantos arredondados */
+            color: white; /*cor do texto */
+            font-weight: bold; /*deixa  texto em negrito */ 
+            font-size: 16px; /* tamnho da fonte */ 
+            margin-bottom: 15px; /*espaço de 15 px abaixo do elemento */ 
+        }
+
+        /* Foto */
+        .foto {
+            width: 180px; /*largura da foto */ 
+           height: 180px; /*altura da foto */
+            object-fit: cover;  /* preenche todo o espaço */ 
+            border-radius: 50%; /*transforma a imagem quadrada em um circulo perfeito */
+            border: 4px solid #f8bbf5; /*borda rosa claro de 4px ao redor da imagem */
+            margin-bottom: 15px; /*espaço de 15px abaixo */ 
+            transition: transform 0.3s ease; /* animação de 0.3 segundos */ 
+        }
+   
+        /* quando o mouse passar por cima do card */ 
+        .card:hover .foto {
+            transform: scale(1.05); /*aumenta a foto em 5% */
+            border-color: #df1ee9; /* a cor da borda fica mais forte */
+        }
+
+    
+
+        /* adapta em telas menores */
+        @media (max-width: 768px) {
+            .titulo {
+                font-size: 32px;
+            }
+            .album {
+                gap: 20px;
+            }
+            .card {
+                width: 200px;
+            }
+            .foto {
+                width: 140px;
+                height: 140px;
+            }
+
+        }
+    </style>
+</head>
+<body>
+
+    <div class="titulo"> Crescendo com Débora </div>
+    <div class="subtitulo">"É justo que muito custe o que muito vale." — Santa Teresa de Ávila </div>
+
+    
+    <div class="album">
+
+        <!-- 1ª fase: 1 anos -->
+        <div class="card">
+            <div class="idade"> 1 ano</div>
+            <img class="foto" src="img/1 ano.jpeg" alt="Débora 1 anos">
+        </div>
+
+       
+
+        <!-- 2ª fase: 2 anos -->
+        <div class="card">
+            <div class="idade"> 2 anos</div>
+            <img class="foto" src="img/2 anos.jpeg" alt="Débora 2 anos">
+        </div>
+
+       
+
+        <!-- 3ª fase: 3 anos -->
+        <div class="card">
+            <div class="idade"> 3 anos</div>
+            <img class="foto" src="img/3 anos.jpeg" alt="Débora 3 anos">
+        </div>
+
+        
+
+        <!-- 4ª fase: 4 anos -->
+        <div class="card">
+            <div class="idade"> 4 anos</div>
+            <img class="foto" src="img/4 anos.jpeg" alt="Débora 4 anos">
+        </div>
+
+        
+
+        <!-- 5ª fase: 5 anos -->
+        <div class="card">
+            <div class="idade"> 5 anos</div>
+            <img class="foto" src="img/5 anos.jpeg" alt="Débora 5 horas">
+            
+        </div>
+         
+        <!-- 6ª fase: 6 anos -->
+        <div class="card">
+            <div class="idade"> 6 anos</div>
+            <img class="foto" src="img/6 anos.jpeg" alt="Débora 6 anos">
+        </div>
+
+        
+
+        <!-- 7ª fase: 7 anos -->
+        <div class="card">
+            <div class="idade"> 7 anos</div>
+            <img class="foto" src="img/7 anos.jpeg" alt="Débora 7 anos">
+        </div>
+
+        
+
+        <!-- 8ª fase: 8 anos -->
+        <div class="card">
+            <div class="idade"> 8 anos</div>
+            <img class="foto" src="img/8 anos.jpeg" alt="Débora 8 anos">
+        </div>
+
+        
+
+        <!-- 9ª fase: 9 anos -->
+        <div class="card">
+            <div class="idade"> 9 anos</div>
+            <img class="foto" src="img/9 anos.jpeg" alt="Débora 9 anos">
+        </div>
+
+        
+
+        <!-- 10ª fase: 10 anos -->
+        <div class="card">
+            <div class="idade"> 10 anos </div>
+            <img class="foto" src="img/10 anos.jpeg" alt="Débora 10 anos">
+        </div>
+
+
+        <!-- 11ª fase: 11 anos -->
+        <div class="card">
+            <div class="idade"> 11 anos</div>
+            <img class="foto" src="img/11 anos.jpeg" alt="Débora 11 anos">
+        </div>
+
+        
+
+        <!-- 12ª fase: 12 anos -->
+        <div class="card">
+            <div class="idade"> 12 anos</div>
+            <img class="foto" src="img/12 anos.jpeg" alt="Débora 12 horas">
+            
+        </div>
+         
+        <!-- 13ª fase: 13 anos -->
+        <div class="card">
+            <div class="idade"> 13 anos</div>
+            <img class="foto" src="img/13 anos.jpeg" alt="Débora 13 anos">
+        </div>
+
+        
+
+        <!-- 14ª fase: 14 anos -->
+        <div class="card">
+            <div class="idade"> 14 anos</div>
+            <img class="foto" src="img/14 anos.jpeg" alt="Débora 14 anos">
+        </div>
+
+        
+
+        <!-- 15ª fase: 15 anos -->
+        <div class="card">
+            <div class="idade"> 15 anos</div>
+            <img class="foto" src="img/15 anos.jpeg" alt="Débora 15 anos">
+        </div>
+
+        
+
+        <!-- 16ª fase: 16 anos -->
+        <div class="card"> 
+            <div class="idade"> 16 anos</div>
+            <img class="foto" src="img/16 anos.jpeg" alt="Débora 16 anos">
+        </div>
+
+
+    </div>
+<footer>
+        <p> &copy; 2026 - Débora </p>
+    </footer>
+</body>
+</html>
